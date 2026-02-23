@@ -1,0 +1,1 @@
+export LIBRARY_DB_DSN="postgres://library_user:YOUR_PASSWORD@localhost:5432/community_library_db?sslmode=disable"
